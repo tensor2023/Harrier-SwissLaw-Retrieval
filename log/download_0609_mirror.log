@@ -1,0 +1,113 @@
+Traceback (most recent call last):
+  File "/home/gaoxueqing/.local/lib/python3.13/site-packages/huggingface_hub/file_download.py", line 1696, in _get_metadata_or_catch_error
+    raise FileMetadataError(
+    ...<3 lines>...
+    )
+huggingface_hub.errors.FileMetadataError: Distant resource does not seem to be on huggingface.co. It is possible that a configuration issue prevents you from downloading resources from https://huggingface.co. Please check your firewall and proxy settings and make sure your SSL certificates are updated.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/gaoxueqing/.local/bin/hf", line 6, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/gaoxueqing/.local/lib/python3.13/site-packages/huggingface_hub/cli/hf.py", line 113, in main
+    app()
+    ~~~^^
+  File "/home/gaoxueqing/miniconda3/lib/python3.13/site-packages/typer/main.py", line 327, in __call__
+    raise e
+  File "/home/gaoxueqing/miniconda3/lib/python3.13/site-packages/typer/main.py", line 310, in __call__
+    return get_command(self)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/gaoxueqing/miniconda3/lib/python3.13/site-packages/click/core.py", line 1442, in __call__
+    return self.main(*args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/gaoxueqing/miniconda3/lib/python3.13/site-packages/typer/core.py", line 803, in main
+    return _main(
+        self,
+    ...<6 lines>...
+        **extra,
+    )
+  File "/home/gaoxueqing/miniconda3/lib/python3.13/site-packages/typer/core.py", line 192, in _main
+    rv = self.invoke(ctx)
+  File "/home/gaoxueqing/.local/lib/python3.13/site-packages/huggingface_hub/cli/_cli_utils.py", line 131, in invoke
+    return super().invoke(ctx)
+           ~~~~~~~~~~~~~~^^^^^
+  File "/home/gaoxueqing/miniconda3/lib/python3.13/site-packages/click/core.py", line 1830, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/gaoxueqing/miniconda3/lib/python3.13/site-packages/click/core.py", line 1226, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gaoxueqing/miniconda3/lib/python3.13/site-packages/click/core.py", line 794, in invoke
+    return callback(*args, **kwargs)
+  File "/home/gaoxueqing/miniconda3/lib/python3.13/site-packages/typer/main.py", line 691, in wrapper
+    return callback(**use_params)
+  File "/home/gaoxueqing/.local/lib/python3.13/site-packages/huggingface_hub/cli/download.py", line 214, in download
+    _print_result(run_download())
+                  ~~~~~~~~~~~~^^
+  File "/home/gaoxueqing/.local/lib/python3.13/site-packages/huggingface_hub/cli/download.py", line 176, in run_download
+    return snapshot_download(
+        repo_id=repo_id,
+    ...<10 lines>...
+        dry_run=dry_run,
+    )
+  File "/home/gaoxueqing/.local/lib/python3.13/site-packages/huggingface_hub/utils/_validators.py", line 88, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/home/gaoxueqing/.local/lib/python3.13/site-packages/huggingface_hub/_snapshot_download.py", line 455, in snapshot_download
+    thread_map(
+    ~~~~~~~~~~^
+        _inner_hf_hub_download,
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        tqdm_class=tqdm_class,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/gaoxueqing/miniconda3/lib/python3.13/site-packages/tqdm/contrib/concurrent.py", line 69, in thread_map
+    return _executor_map(ThreadPoolExecutor, fn, *iterables, **tqdm_kwargs)
+  File "/home/gaoxueqing/miniconda3/lib/python3.13/site-packages/tqdm/contrib/concurrent.py", line 51, in _executor_map
+    return list(tqdm_class(ex.map(fn, *iterables, chunksize=chunksize), **kwargs))
+  File "/home/gaoxueqing/miniconda3/lib/python3.13/site-packages/tqdm/std.py", line 1169, in __iter__
+    for obj in iterable:
+               ^^^^^^^^
+  File "/home/gaoxueqing/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/gaoxueqing/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/home/gaoxueqing/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/home/gaoxueqing/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/gaoxueqing/miniconda3/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/gaoxueqing/.local/lib/python3.13/site-packages/huggingface_hub/_snapshot_download.py", line 435, in _inner_hf_hub_download
+    hf_hub_download(  # type: ignore
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+        repo_id,
+        ^^^^^^^^
+    ...<14 lines>...
+        dry_run=dry_run,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/gaoxueqing/.local/lib/python3.13/site-packages/huggingface_hub/utils/_validators.py", line 88, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/home/gaoxueqing/.local/lib/python3.13/site-packages/huggingface_hub/file_download.py", line 976, in hf_hub_download
+    return _hf_hub_download_to_local_dir(
+        # Destination
+    ...<16 lines>...
+        dry_run=dry_run,
+    )
+  File "/home/gaoxueqing/.local/lib/python3.13/site-packages/huggingface_hub/file_download.py", line 1342, in _hf_hub_download_to_local_dir
+    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gaoxueqing/.local/lib/python3.13/site-packages/huggingface_hub/file_download.py", line 1785, in _raise_on_head_call_error
+    raise LocalEntryNotFoundError(
+    ...<3 lines>...
+    ) from head_call_error
+huggingface_hub.errors.LocalEntryNotFoundError: An error happened while trying to locate the file on the Hub and we cannot find the requested files in the local cache. Please check your connection and try again or make sure your Internet connection is on.
+ERROR conda.cli.main_run:execute(142): `conda run hf download microsoft/harrier-oss-v1-27b model-00006-of-00011.safetensors model-00009-of-00011.safetensors --local-dir /mnt/data/gaoxueqing/2026/Competitions/LLMSwiss/models/harrier-27b --repo-type model` failed. (See above for error)

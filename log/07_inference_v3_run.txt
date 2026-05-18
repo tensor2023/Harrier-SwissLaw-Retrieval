@@ -1,0 +1,95 @@
+
+Loading court:   0%|          | 0/25 [00:00<?, ?it/s]
+Loading court:   4%|▍         | 1/25 [00:00<00:22,  1.07it/s]
+Loading court:   8%|▊         | 2/25 [00:01<00:18,  1.27it/s]
+Loading court:  12%|█▏        | 3/25 [00:02<00:16,  1.35it/s]
+Loading court:  16%|█▌        | 4/25 [00:02<00:15,  1.40it/s]
+Loading court:  20%|██        | 5/25 [00:03<00:14,  1.41it/s]
+Loading court:  24%|██▍       | 6/25 [00:04<00:13,  1.40it/s]
+Loading court:  28%|██▊       | 7/25 [00:05<00:12,  1.41it/s]
+Loading court:  32%|███▏      | 8/25 [00:05<00:12,  1.41it/s]
+Loading court:  36%|███▌      | 9/25 [00:06<00:11,  1.43it/s]
+Loading court:  40%|████      | 10/25 [00:07<00:10,  1.42it/s]
+Loading court:  44%|████▍     | 11/25 [00:07<00:09,  1.42it/s]
+Loading court:  48%|████▊     | 12/25 [00:08<00:09,  1.43it/s]
+Loading court:  52%|█████▏    | 13/25 [00:09<00:08,  1.43it/s]
+Loading court:  56%|█████▌    | 14/25 [00:10<00:07,  1.38it/s]
+Loading court:  60%|██████    | 15/25 [00:11<00:08,  1.23it/s]
+Loading court:  64%|██████▍   | 16/25 [00:12<00:07,  1.17it/s]
+Loading court:  68%|██████▊   | 17/25 [00:13<00:07,  1.13it/s]
+Loading court:  72%|███████▏  | 18/25 [00:14<00:06,  1.08it/s]
+Loading court:  76%|███████▌  | 19/25 [00:15<00:05,  1.06it/s]
+Loading court:  80%|████████  | 20/25 [00:15<00:04,  1.07it/s]
+Loading court:  84%|████████▍ | 21/25 [00:16<00:03,  1.06it/s]
+Loading court:  88%|████████▊ | 22/25 [00:17<00:02,  1.06it/s]
+Loading court:  92%|█████████▏| 23/25 [00:18<00:01,  1.13it/s]
+Loading court:  96%|█████████▌| 24/25 [00:19<00:00,  1.16it/s]
+Loading court: 100%|██████████| 25/25 [00:20<00:00,  1.27it/s]
+Loading court: 100%|██████████| 25/25 [00:20<00:00,  1.25it/s]
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 310/310 [00:00<00:00, 8005.48it/s]
+
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 393/393 [00:00<00:00, 8564.07it/s]
+
+Inference:   0%|          | 0/40 [00:00<?, ?it/s]
+Inference:   2%|▎         | 1/40 [00:04<03:06,  4.77s/it]
+Inference:   5%|▌         | 2/40 [00:08<02:46,  4.39s/it]
+Inference:   8%|▊         | 3/40 [00:13<02:39,  4.31s/it]
+Inference:  10%|█         | 4/40 [00:17<02:33,  4.26s/it]
+Inference:  12%|█▎        | 5/40 [00:21<02:28,  4.23s/it]
+Inference:  15%|█▌        | 6/40 [00:26<02:29,  4.41s/it]
+Inference:  18%|█▊        | 7/40 [00:30<02:23,  4.34s/it]
+Inference:  20%|██        | 8/40 [00:34<02:19,  4.36s/it]
+Inference:  22%|██▎       | 9/40 [00:39<02:15,  4.37s/it]
+Inference:  25%|██▌       | 10/40 [00:43<02:10,  4.33s/it]
+Inference:  28%|██▊       | 11/40 [00:48<02:08,  4.44s/it]
+Inference:  30%|███       | 12/40 [00:52<02:02,  4.36s/it]
+Inference:  32%|███▎      | 13/40 [00:56<02:00,  4.45s/it]
+Inference:  35%|███▌      | 14/40 [01:01<01:58,  4.57s/it]
+Inference:  38%|███▊      | 15/40 [01:06<01:54,  4.58s/it]
+Inference:  40%|████      | 16/40 [01:11<01:51,  4.63s/it]
+Inference:  42%|████▎     | 17/40 [01:15<01:43,  4.52s/it]
+Inference:  45%|████▌     | 18/40 [01:19<01:39,  4.50s/it]
+Inference:  48%|████▊     | 19/40 [01:24<01:33,  4.44s/it]
+Inference:  50%|█████     | 20/40 [01:28<01:27,  4.36s/it]
+Inference:  52%|█████▎    | 21/40 [01:34<01:30,  4.78s/it]
+Inference:  55%|█████▌    | 22/40 [01:38<01:23,  4.65s/it]
+Inference:  57%|█████▊    | 23/40 [01:42<01:16,  4.52s/it]
+Inference:  60%|██████    | 24/40 [01:47<01:12,  4.50s/it]
+Inference:  62%|██████▎   | 25/40 [01:51<01:06,  4.45s/it]
+Inference:  65%|██████▌   | 26/40 [01:55<01:00,  4.34s/it]
+Inference:  68%|██████▊   | 27/40 [01:59<00:55,  4.26s/it]
+Inference:  70%|███████   | 28/40 [02:03<00:50,  4.21s/it]
+Inference:  72%|███████▎  | 29/40 [02:08<00:47,  4.35s/it]
+Inference:  75%|███████▌  | 30/40 [02:12<00:43,  4.38s/it]
+Inference:  78%|███████▊  | 31/40 [02:17<00:40,  4.46s/it]
+Inference:  80%|████████  | 32/40 [02:22<00:37,  4.65s/it]
+Inference:  82%|████████▎ | 33/40 [02:26<00:31,  4.52s/it]
+Inference:  85%|████████▌ | 34/40 [02:30<00:26,  4.41s/it]
+Inference:  88%|████████▊ | 35/40 [02:35<00:22,  4.43s/it]
+Inference:  90%|█████████ | 36/40 [02:39<00:17,  4.36s/it]
+Inference:  92%|█████████▎| 37/40 [02:43<00:12,  4.31s/it]
+Inference:  95%|█████████▌| 38/40 [02:48<00:08,  4.27s/it]
+Inference:  98%|█████████▊| 39/40 [02:52<00:04,  4.21s/it]
+Inference: 100%|██████████| 40/40 [02:56<00:00,  4.26s/it]
+Inference: 100%|██████████| 40/40 [02:56<00:00,  4.41s/it]
+Loading laws index...
+  175933 laws, dim=1024
+Building laws TF-IDF...
+Loading court_considerations...
+  2476315 court docs
+Building court TF-IDF...
+Loading Harrier...
+Loading finetuned BGE reranker: /home/gaoxueqing/2026/Competitions/LLMSwiss/models/bge-reranker-swiss
+  BGE reranker loaded
+
+Saved → /home/gaoxueqing/2026/Competitions/LLMSwiss/data/submission_v3.csv
+   query_id                                predicted_citations
+0  test_001  Art. 5 Abs. 3 414.172;Art. 62 Abs. 1 URG;Art. ...
+1  test_002  Art. 14 Abs. 5 HArGV;Art. 83 Abs. 1 SVG;Art. 8...
+2  test_003  Art. 96 Abs. 6 BSV;4A_294/2019 13.11.2019 E. 6...
+3  test_004  Art. 174 Abs. 2 SchKG;Art. 206 Abs. 3 SchKG;Ar...
+4  test_005  Art. 99 SchKG;Art. 73d VZG;Art. 287 Abs. 3 Sch...
+Avg citations/query: 12.8  (min=1, max=20)

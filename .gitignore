@@ -1,0 +1,19 @@
+# Blog - do not push
+Blog/
+log/对话1.md
+log/27B下好后.md
+
+# Claude Code settings
+.claude/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large download logs
+log/wget_06.log
+log/wget_09.log
+
+# Symlinks to external storage
+data
+models

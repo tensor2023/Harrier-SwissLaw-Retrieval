@@ -1,0 +1,2 @@
+Returning existing local_dir `/mnt/data/gaoxueqing/2026/Competitions/LLMSwiss/models/harrier-27b` as remote repo cannot be accessed in `snapshot_download` ([Errno 101] Network is unreachable).
+path=/mnt/data/gaoxueqing/2026/Competitions/LLMSwiss/models/harrier-27b
